@@ -1,0 +1,9 @@
+Vitamin C Serum, Garnier, 188, 1000.0, France
+Skin Cleanser, Cetaphil, 120, 200.0, Switzerland
+Sunscreen, Aqualogica, 81, 700.0, India
+Moisturizing Cream, Nivea, 250, 350.0, Germany
+Hydrating Toner, Plum, 150, 450.0, India
+Face Wash, Himalaya, 155, 180.0, India
+Foaming, Garnier, 110, 200.0, France
+Lip Balm, Vasline, 61, 150.0, USA
+Double Serum, Clarins, 100, 500.0, France
